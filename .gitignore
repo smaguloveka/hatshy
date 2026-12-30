@@ -1,0 +1,12 @@
+.venv/
+models/
+data/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+scratch_ref/
+# озвучка голосами macOS и свой файл уведомления — не публиковать
+samples/*.wav
+samples/*.mp3
+app/static/consent.mp3

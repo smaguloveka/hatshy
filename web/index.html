@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Hatshy — секретарь совещаний</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/static/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta name="theme-color" content="#14171b">
+<link rel="stylesheet" href="/static/fonts.css">
+<style>
+body{margin:0}*{box-sizing:border-box}
+:root,[data-theme="light"]{--bg:oklch(0.985 0.002 250);--surface:#fff;--soft:oklch(0.965 0.003 250);--line:oklch(0.92 0.004 250);--ink:oklch(0.23 0.006 250);--ink2:oklch(0.47 0.006 250);--ink3:oklch(0.62 0.006 250);--accent:oklch(0.61 0.21 27);--accentSoft:oklch(0.955 0.025 27);--ok:oklch(0.56 0.12 155);--okSoft:oklch(0.955 0.03 155);--warn:oklch(0.6 0.13 70);--warnSoft:oklch(0.96 0.035 80);--inv:oklch(0.23 0.006 250);--invInk:#fff;--shade:oklch(0.2 0.01 250 / 0.28)}
+[data-theme="dark"]{--bg:oklch(0.165 0.004 250);--surface:oklch(0.2 0.005 250);--soft:oklch(0.245 0.005 250);--line:oklch(0.3 0.006 250);--ink:oklch(0.95 0.003 250);--ink2:oklch(0.75 0.005 250);--ink3:oklch(0.6 0.006 250);--accent:oklch(0.67 0.19 27);--accentSoft:oklch(0.29 0.06 27);--ok:oklch(0.74 0.12 155);--okSoft:oklch(0.29 0.045 155);--warn:oklch(0.8 0.12 75);--warnSoft:oklch(0.31 0.045 75);--inv:oklch(0.95 0.003 250);--invInk:oklch(0.17 0.004 250);--shade:oklch(0 0 0 / 0.5)}
+a{color:var(--ink);text-decoration:none}a:hover{color:var(--accent)}
+input,button,select{font-family:inherit}
+input[type="date"]{color-scheme:light dark}
+@keyframes hpulse{0%{box-shadow:0 0 0 0 oklch(0.61 0.21 27 / 0.55)}100%{box-shadow:0 0 0 9px oklch(0.61 0.21 27 / 0)}}
+@keyframes hwave{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes hin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:960px){
+div[data-theme]{flex-direction:column}
+div[data-theme]>aside{width:auto!important;height:auto!important;position:sticky!important;top:0;z-index:15;flex-direction:row!important;flex-wrap:wrap;align-items:center;gap:10px!important;padding:10px 12px!important;border-right:none!important;border-bottom:1px solid var(--line)}
+div[data-theme]>aside>nav{flex-direction:row!important;flex-wrap:wrap}
+div[data-theme]>aside>nav>button{height:32px!important}
+div[data-theme]>aside [data-hide-narrow]{display:none!important}
+div[data-theme]>aside>div:last-child{margin-top:0!important;flex-direction:row!important}
+div[data-theme]>main{padding:16px 14px 40px!important}
+[data-hs=filters]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+[data-hs=settings]{grid-template-columns:1fr!important}
+[data-hs=setnav]{position:static!important;flex-direction:row!important;overflow-x:auto}
+}
+/* наведение: перекрывает стили, заданные на самих элементах */
+.hv-soft:hover{background:var(--soft)!important}
+.hv-ink:hover{color:var(--ink)!important}
+.hv-accent:hover{color:var(--accent)!important}
+.hv-line:hover{border-color:var(--ink3)!important}
+.hv-dim:hover{opacity:0.88!important}
+.hv-fade:hover{opacity:0.8!important}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="/static/vendor/react.production.min.js"></script>
+<script src="/static/vendor/react-dom.production.min.js"></script>
+<script src="/static/i18n.js"></script>
+<script src="/static/ui/core.js"></script>
+<script src="/static/ui/web-logic.js"></script>
+<script src="/static/ui/web-screens.js"></script>
+<script src="/static/ui/web-dialogs.js"></script>
+<script src="/static/ui/web-app.js"></script>
+</body>
+</html>

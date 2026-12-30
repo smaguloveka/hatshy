@@ -1,0 +1,435 @@
+{
+ "meetings": [
+  {
+   "number": 1,
+   "title": "Новые автобусные маршруты и подготовка депо к зиме",
+   "organization": "ТОО «Қиял Транзит» (вымышленная компания)",
+   "chair": "Рустем Кайратович",
+   "participants": [
+    {
+     "name": "Рустем Кайратович",
+     "role": "генеральный директор",
+     "turns": 11,
+     "present": true
+    },
+    {
+     "name": "Жулдыз Маратовна",
+     "role": "директор по перевозкам",
+     "turns": 4,
+     "present": true
+    },
+    {
+     "name": "Олжас Дамирович",
+     "role": "начальник депо",
+     "turns": 6,
+     "present": true
+    },
+    {
+     "name": "Сабина Армановна",
+     "role": "руководитель службы персонала",
+     "turns": 2,
+     "present": true
+    },
+    {
+     "name": "Отдел закупок",
+     "role": "подразделение; исполнитель M1-T02, на встрече не выступает",
+     "turns": 0,
+     "present": false
+    }
+   ],
+   "topics": [
+    "Новые маршруты и интервал движения",
+    "Автобусы и запчасти",
+    "Отопление в депо",
+    "Зимние шины",
+    "Обучение водителей",
+    "Объявления и отчёт"
+   ],
+   "key_facts": [
+    "За сентябрь перевезли 412 тысяч пассажиров",
+    "Интервал в часы пик — до 17 минут, цель — 9 минут",
+    "Нужно ещё шесть автобусов: четыре готовы, два в ремонте",
+    "Отопление работает в пяти боксах из семи",
+    "Курс зимнего вождения прошли 18 водителей из 64"
+   ],
+   "speaker_handoff_cues": [
+    "Рустем Кайратович → Жулдыз Маратовна: «Жулдыз Маратовна, расскажите про маршруты.»",
+    "Рустем Кайратович → Олжас Дамирович: «Олжас Дамирович, шесть автобусов найдутся?»",
+    "Олжас Дамирович → Сабина Армановна: участница вступает сама и обращается к председателю: «Рустем Кайратович, можно про водителей?»"
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Осенние курсы и онлайн-запись в библиотеках",
+   "organization": "Сеть библиотек «Қиял Кітап» (вымышленная организация)",
+   "chair": "Лаура Бериковна",
+   "participants": [
+    {
+     "name": "Лаура Бериковна",
+     "role": "директор сети библиотек",
+     "turns": 9,
+     "present": true
+    },
+    {
+     "name": "Арман Ильясович",
+     "role": "руководитель цифровых сервисов",
+     "turns": 4,
+     "present": true
+    },
+    {
+     "name": "Камила Аскаровна",
+     "role": "методист образовательных программ",
+     "turns": 3,
+     "present": true
+    },
+    {
+     "name": "Дастан Мейрамович",
+     "role": "заведующий хозяйством",
+     "turns": 3,
+     "present": true
+    },
+    {
+     "name": "Санжар",
+     "role": "дизайнер; исполнитель M2-T03, на встрече не присутствует",
+     "turns": 0,
+     "present": false
+    }
+   ],
+   "topics": [
+    "Онлайн-запись читателей",
+    "Осенние курсы и афиша",
+    "Ремонт читального зала"
+   ],
+   "key_facts": [
+    "Онлайн-запись запускают к 9 октября",
+    "На курс казахского языка нужны две группы"
+   ],
+   "speaker_handoff_cues": [
+    "Лаура Бериковна → Арман Ильясович: «Арман Ильясович, запустите онлайн-запись читателей к 9 октября.»"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "M1-T01",
+   "meeting": 1,
+   "topic": "Маршруты",
+   "description": "Провести пробные рейсы по двум новым маршрутам",
+   "assignee": "Жулдыз Маратовна",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Рустем Кайратович",
+   "deadline_raw": "до 2 октября",
+   "deadline_kind": "absolute_date",
+   "deadline_iso": "2026-10-02",
+   "deadline_note": "",
+   "source_quote": "Жулдыз Маратовна, проведите пробные рейсы по обоим маршрутам до 2 октября.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "easy",
+   "difficulty_reason": "Действие, ответственный и дата названы в одной фразе."
+  },
+  {
+   "id": "M1-T02",
+   "meeting": 1,
+   "topic": "Маршруты",
+   "description": "Оформить заказ на тормозные колодки для автобусов в ремонте",
+   "assignee": "Отдел закупок",
+   "assignee_kind": "department",
+   "co_assignees": [],
+   "issued_by": "Рустем Кайратович",
+   "deadline_raw": "до 28 сентября",
+   "deadline_kind": "absolute_date",
+   "deadline_iso": "2026-09-28",
+   "deadline_note": "",
+   "source_quote": "Отдел закупок пусть оформит заказ на тормозные колодки до 28 сентября.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Ответственный — подразделение, его представителя на встрече нет."
+  },
+  {
+   "id": "M1-T03",
+   "meeting": 1,
+   "topic": "Маршруты",
+   "description": "Обновить расписание маршрутов и опубликовать его на сайте",
+   "assignee": "Жулдыз Маратовна",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Жулдыз Маратовна",
+   "deadline_raw": "жұмаға дейін",
+   "deadline_kind": "relative_weekday",
+   "deadline_iso": "2026-09-25",
+   "deadline_note": "",
+   "source_quote": "Кестені жұмаға дейін жаңартып, сайтқа шығарамын.",
+   "appears_in_protocol_table": false,
+   "extraction_difficulty": "hard",
+   "difficulty_reason": "Обязательство участницы, а не поручение председателя; срок назван по-казахски внутри русской реплики."
+  },
+  {
+   "id": "M1-T04",
+   "meeting": 1,
+   "topic": "Зима в депо",
+   "description": "Запустить два котла и проверить отопление во всех боксах депо",
+   "assignee": "Олжас Дамирович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Рустем Кайратович",
+   "deadline_raw": "до конца недели",
+   "deadline_kind": "relative_week",
+   "deadline_iso": "2026-09-25",
+   "deadline_note": "",
+   "source_quote": "Запустите оба котла и проверьте отопление во всех боксах до конца недели.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Имя в самой фразе не названо: ответственный понятен из предыдущих реплик."
+  },
+  {
+   "id": "M1-T05",
+   "meeting": 1,
+   "topic": "Зима в депо",
+   "description": "Подготовить расчёт по зимним шинам с ценами трёх продавцов",
+   "assignee": "Олжас Дамирович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Рустем Кайратович",
+   "deadline_raw": "в течение 10 дней",
+   "deadline_kind": "relative_period",
+   "deadline_iso": "2026-10-03",
+   "deadline_note": "",
+   "source_quote": "Подготовьте расчёт по шинам с ценами трёх продавцов в течение 10 дней.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Срок относительный, имя в самой фразе не названо."
+  },
+  {
+   "id": "M1-T06",
+   "meeting": 1,
+   "topic": "Зима в депо",
+   "description": "Составить график обучения водителей зимнему вождению и согласовать его с депо",
+   "assignee": "Сабина Армановна",
+   "assignee_kind": "person_present",
+   "co_assignees": [
+    "Олжас Дамирович"
+   ],
+   "issued_by": "Рустем Кайратович",
+   "deadline_raw": "к понедельнику",
+   "deadline_kind": "relative_weekday",
+   "deadline_iso": "2026-09-28",
+   "deadline_note": "",
+   "source_quote": "Сабина Армановна, составьте график обучения для остальных и согласуйте его с депо к понедельнику.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Два действия в одной фразе — это одно поручение; депо — соисполнитель."
+  },
+  {
+   "id": "M1-T07",
+   "meeting": 1,
+   "topic": "Зима в депо",
+   "description": "Выделить учебный автобус и инструктора для курсов",
+   "assignee": "Олжас Дамирович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Олжас Дамирович",
+   "deadline_raw": "на следующей неделе",
+   "deadline_kind": "relative_week",
+   "deadline_iso": "2026-10-02",
+   "deadline_note": "",
+   "source_quote": "Со своей стороны выделю учебный автобус и инструктора на следующей неделе.",
+   "appears_in_protocol_table": false,
+   "extraction_difficulty": "hard",
+   "difficulty_reason": "Участник сам берёт обязательство, председатель его не повторяет."
+  },
+  {
+   "id": "M1-T08",
+   "meeting": 1,
+   "topic": "Маршруты",
+   "description": "Развесить на остановках объявления о новых маршрутах",
+   "assignee": "Жулдыз Маратовна",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Рустем Кайратович",
+   "deadline_raw": "после пробных рейсов",
+   "deadline_kind": "dependent_on_event",
+   "deadline_iso": "",
+   "deadline_note": "",
+   "source_quote": "Жулдыз Маратовна, после пробных рейсов повесьте объявления на остановках.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "hard",
+   "difficulty_reason": "Срок зависит от другого события, даты нет."
+  },
+  {
+   "id": "M1-T09",
+   "meeting": 1,
+   "topic": "Зима в депо",
+   "description": "Представить отчёт о готовности депо к зиме",
+   "assignee": "Олжас Дамирович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Рустем Кайратович",
+   "deadline_raw": "до 12 октября",
+   "deadline_kind": "absolute_date",
+   "deadline_iso": "2026-10-12",
+   "deadline_note": "",
+   "source_quote": "И последнее: отчёт о готовности к зиме жду от Олжаса Дамировича до 12 октября.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Имя ответственного стоит в родительном падеже."
+  },
+  {
+   "id": "M2-T01",
+   "meeting": 2,
+   "topic": "Онлайн-запись",
+   "description": "Запустить онлайн-запись читателей на сайте",
+   "assignee": "Арман Ильясович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Лаура Бериковна",
+   "deadline_raw": "к 9 октября",
+   "deadline_kind": "absolute_date",
+   "deadline_iso": "2026-10-09",
+   "deadline_note": "",
+   "source_quote": "Арман Ильясович, запустите онлайн-запись читателей к 9 октября.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "easy",
+   "difficulty_reason": "Имя, действие и дата названы в одной фразе."
+  },
+  {
+   "id": "M2-T02",
+   "meeting": 2,
+   "topic": "Онлайн-запись",
+   "description": "Прислать сотрудникам инструкцию по онлайн-записи",
+   "assignee": "Арман Ильясович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Арман Ильясович",
+   "deadline_raw": "через неделю",
+   "deadline_kind": "relative_period",
+   "deadline_iso": "2026-09-30",
+   "deadline_note": "",
+   "source_quote": "Инструкцию для сотрудников пришлю через неделю.",
+   "appears_in_protocol_table": false,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Участник сам берёт обязательство; срок считается от даты встречи."
+  },
+  {
+   "id": "M2-T03",
+   "meeting": 2,
+   "topic": "Осенние курсы",
+   "description": "Нарисовать афишу осенних курсов",
+   "assignee": "Санжар",
+   "assignee_kind": "person_absent",
+   "co_assignees": [
+    "Камила Аскаровна"
+   ],
+   "issued_by": "Лаура Бериковна",
+   "deadline_raw": "до вторника",
+   "deadline_kind": "relative_weekday",
+   "deadline_iso": "2026-09-29",
+   "deadline_note": "",
+   "source_quote": "Пусть Санжар нарисует новую афишу до вторника.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "hard",
+   "difficulty_reason": "Исполнителя нет на встрече, известно только имя."
+  },
+  {
+   "id": "M2-T04",
+   "meeting": 2,
+   "topic": "Осенние курсы",
+   "description": "Набрать две группы на курс казахского языка",
+   "assignee": "Камила Аскаровна",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Лаура Бериковна",
+   "deadline_raw": "за три недели",
+   "deadline_kind": "relative_period",
+   "deadline_iso": "2026-10-14",
+   "deadline_note": "",
+   "source_quote": "Камила Аскаровна, наберите две группы на курс казахского языка за три недели.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Срок-длительность нужно перевести в дату."
+  },
+  {
+   "id": "M2-T05",
+   "meeting": 2,
+   "topic": "Осенние курсы",
+   "description": "Подготовить отчёт о летних кружках",
+   "assignee": "Камила Аскаровна",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Лаура Бериковна",
+   "deadline_raw": "айдың соңына дейін",
+   "deadline_kind": "relative_period",
+   "deadline_iso": "2026-09-30",
+   "deadline_note": "",
+   "source_quote": "Ал жазғы үйірмелер туралы есепті айдың соңына дейін дайындаңыз.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "hard",
+   "difficulty_reason": "Поручение и срок даны по-казахски, имя названо в предыдущей фразе."
+  },
+  {
+   "id": "M2-T06",
+   "meeting": 2,
+   "topic": "Читальный зал",
+   "description": "Заменить лампы в читальном зале",
+   "assignee": "Дастан Мейрамович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Лаура Бериковна",
+   "deadline_raw": "завтра",
+   "deadline_kind": "relative_day",
+   "deadline_iso": "2026-09-24",
+   "deadline_note": "",
+   "source_quote": "Дастан Мейрамович, замените завтра лампы в читальном зале.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "easy",
+   "difficulty_reason": "Все поля названы явно."
+  },
+  {
+   "id": "M2-T07",
+   "meeting": 2,
+   "topic": "Читальный зал",
+   "description": "Посчитать, сколько стульев нужно заменить",
+   "assignee": "Дастан Мейрамович",
+   "assignee_kind": "person_present",
+   "co_assignees": [],
+   "issued_by": "Лаура Бериковна",
+   "deadline_raw": "",
+   "deadline_kind": "none",
+   "deadline_iso": "",
+   "deadline_note": "",
+   "source_quote": "И посчитайте, сколько стульев пора менять.",
+   "appears_in_protocol_table": true,
+   "extraction_difficulty": "medium",
+   "difficulty_reason": "Срок не назван."
+  },
+  {
+   "id": "M2-T08",
+   "meeting": 2,
+   "topic": "Читальный зал",
+   "description": "Составить смету на новую мебель",
+   "assignee": "Лаура Бериковна",
+   "assignee_kind": "chair_self",
+   "co_assignees": [],
+   "issued_by": "Лаура Бериковна",
+   "deadline_raw": "позже",
+   "deadline_kind": "dependent_on_event",
+   "deadline_iso": "",
+   "deadline_note": "",
+   "source_quote": "Смету на мебель составлю сама, но позже.",
+   "appears_in_protocol_table": false,
+   "extraction_difficulty": "hard",
+   "difficulty_reason": "Председатель берёт задачу на себя, даты нет."
+  }
+ ],
+ "table_vs_dialogue_discrepancies": [
+  "M1: обязательства самих участников (M1-T03, M1-T07) не входят в итоговую таблицу, но в эталоне они есть."
+ ],
+ "edge_cases": [
+  "M1-T03: срок «жұмаға дейін» назван по-казахски внутри смешанной реплики.",
+  "M1-T08: срок зависит от события, поэтому deadline_iso пустой.",
+  "M2-T03: исполнитель не присутствует на встрече.",
+  "M2-T07: срок не назван, deadline_raw пустой."
+ ],
+ "eval_metric_proposal": "Поручения сопоставляются один к одному по сходству текста и цитаты; ответственный и срок оцениваются отдельно на найденных парах. Реализация — scripts/eval.py.",
+ "corrections": []
+}

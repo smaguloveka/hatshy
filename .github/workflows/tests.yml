@@ -1,0 +1,29 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Install
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -r pyproject.toml
+      - name: Unit tests
+        run: .venv/bin/python -m unittest -v
+      - name: Deadline rules
+        run: .venv/bin/python -m app.pipeline.llm.deadline_resolver
+      - name: PDF and DOCX export
+        run: .venv/bin/python scripts/test_export.py
+      - name: JavaScript syntax
+        run: for f in app/static/ui/*.js app/static/i18n.js; do node --check "$f"; done
