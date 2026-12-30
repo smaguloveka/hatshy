@@ -22,7 +22,7 @@ function App({v}){
           h('div',{'data-hide-narrow':'1',style:css('padding:10px 12px;border-radius:9px;background:var(--soft);font-size:12px;color:var(--ink2);display:flex;flex-direction:column;gap:2px')},
             h('div',{style:css('display:flex;align-items:center;gap:6px;color:var(--ink);font-weight:500')},
               h('span',{style:css(`width:6px;height:6px;border-radius:50%;background:${v.contourDot}`)}),
-              'Закрытый контур'),
+              v.contourTitle),
             h('div',null,v.contourText)),
           h('button',{onClick:v.settingsNav.onClick,style:css(`flex-shrink:0;display:flex;align-items:center;gap:10px;height:36px;padding:0 10px;border-radius:8px;border:none;background:${v.settingsNav.bg};color:${v.settingsNav.fg};font-size:14px;font-weight:${v.settingsNav.fw};cursor:pointer;text-align:left`),className:'hv-soft'},
             h('span',null,v.settingsNav.label)),

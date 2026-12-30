@@ -663,6 +663,7 @@ class HatshyWeb extends React.Component {
     const privacy=[['anon','Анонимизация ФИО в экспорте по умолчанию','Замена ФИО на «Участник N» в PDF и DOCX']].map(([k,label,d])=>({label,d,...tog(!!PV[k]),onClick:()=>this.saveSettings({privacy:{...PV,[k]:!PV[k]}},!PV[k]?'Анонимизация включена':'Анонимизация выключена')}));
     const LI=s.llmInfo||ST.llm||{},LF=s.llmForm||{provider:LI.provider||'ollama',ollama_model:LI.ollama_model||'',openai_base_url:LI.openai_base_url||'https://api.openai.com/v1',openai_model:LI.openai_model||'',openai_key:''};
     const saved=ST.llm||LI,ext=saved.provider==='openai';
+    const where=ext?'Текст уходит во внешний API.':'Обработка локальная.';
     const llmTabs=[['ollama','Локально · Ollama'],['openai','OpenAI API']].map(([k,label])=>({label,bg:LF.provider===k?'var(--surface)':'transparent',fg:LF.provider===k?'var(--ink)':'var(--ink3)',onClick:()=>this.setLlm({provider:k})}));
     const om=(LI.ollama_models&&LI.ollama_models.length?LI.ollama_models:[LF.ollama_model]).filter(Boolean);
     const llmV={isOllama:LF.provider!=='openai',isOpenai:LF.provider==='openai',
@@ -805,7 +806,8 @@ class HatshyWeb extends React.Component {
       rows:mtasks.slice(0,3).map((k,i)=>({n:i+1,title:k.title,owner:s.anon?anonName(k.owner):k.ownerShort,due:k.dueDate?`${pad(k.dueDate.getDate())}.${pad(k.dueDate.getMonth()+1)}`:'—'}))};
     return {
       theme,t,nav,settingsNav,langs,me,roleLabel:ROLE_LABEL[role]||'Секретарь',canRecord:role!=='executor',
-      contourDot:s.apiErr?'var(--accent)':'var(--ok)',contourText:MOCK?'Демо-данные (mock) · без сервера':s.apiErr?'Нет связи с локальным сервером':'Аудио и текст не покидают сервер',
+      // ext: выбран внешний OpenAI-совместимый API, текст встреч уходит с сервера
+      contourTitle:ext?'Подключён внешний API':'Закрытый контур',contourDot:s.apiErr?'var(--accent)':ext?'var(--warn)':'var(--ok)',contourText:MOCK?'Демо-данные (mock) · без сервера':s.apiErr?'Нет связи с локальным сервером':ext?'Аудио остаётся на сервере, текст уходит во внешний API':'Аудио и текст не покидают сервер',
       hasApiErr:!!s.apiErr&&!MOCK,apiErr:s.apiErr,
       toggleTheme:()=>{const v=theme==='dark'?'light':'dark';lsSet('hatshy.theme',v);this.setState({theme:v});},
       cycleRole:()=>{const r=['secretary','head','executor'];const v=r[(r.indexOf(role)+1)%3];lsSet('hatshy.role',v);this.setState({role:v});},
@@ -816,7 +818,7 @@ class HatshyWeb extends React.Component {
       liveState:s.stopping?'завершаем…':s.paused?'Пауза':`запись идёт · фрагменты каждые 4 с`,pauseLabel:s.paused?'Продолжить':'Пауза',
       togglePause:()=>this.togglePause(),stopLive:()=>this.stopLive(),stopLabel:s.stopping?'Отправляем последний фрагмент…':'Завершить и сформировать протокол',stopOpacity:s.stopping?0.6:1,
       consentDot:!s.liveNotify?'var(--ink3)':s.livePlayed?'var(--ok)':'var(--warn)',showNotice:s.liveNotify&&!s.livePlayed,noticeText:NOTICE,
-      consentText:s.liveNotify&&!s.livePlayed?'Прочитайте участникам вслух:':s.liveNotify?'Участники уведомлены: прозвучало предупреждение о записи и ИИ-транскрибации (RU/KZ). Обработка локальная.':'Уведомление участников о записи отключено. Обработка локальная.',
+      consentText:s.liveNotify&&!s.livePlayed?'Прочитайте участникам вслух:':s.liveNotify?'Участники уведомлены: прозвучало предупреждение о записи и ИИ-транскрибации (RU/KZ). '+where:'Уведомление участников о записи отключено. '+where,
       liveNotify:s.liveNotify&&s.livePlayed,liveSegs,listening:s.live&&!s.paused,trRef:this.trRef,hasLiveErr:!!s.liveErr,liveErr:s.liveErr,liveCount:s.liveSegs.length,liveSent:`${(s.liveSent/1048576).toFixed(1)} МБ`,
       procSteps,procPct,procLabel,procTitle:s.procTitle,hasProcErr:pErr,procErr:P.error||'неизвестная ошибка',procRunning:!pErr,
       deleteProc:()=>this.deleteMeeting(s.procId,s.procTitle),

@@ -247,7 +247,7 @@ class HatshyMobile extends React.Component {
       stopLive:()=>this.stopLive(),
       live:s.live||s.starting,pillLabel:s.starting?'Подключение…':s.paused?'Запись на паузе':'Идёт запись',timer:mmss(s.sec),pulseDot,wave,
       liveTitle:s.starting?'Подключение микрофона…':(s.liveTitle||'Совещание'),
-      readAloud:s.live&&!s.played,consentLine:!s.live?'':s.played?'Участники уведомлены о записи · обработка локальная':'Прочитайте участникам вслух: '+NOTICE,
+      readAloud:s.live&&!s.played,consentLine:!s.live?'':s.played?'Участники уведомлены о записи · '+((settings.llm||{}).provider==='openai'?'текст уходит во внешний API':'обработка локальная'):'Прочитайте участникам вслух: '+NOTICE,
       noSegs:s.segs.length===0,noSegsText:s.starting?'Ожидаем доступ к микрофону…':'Говорите — расшифровка появится через несколько секунд',
       liveList:s.segs.map((x,i)=>this.segEl(x,i)).reverse(),
       stats:[['overdue','Просрочено','var(--accent)'],['work','В работе','var(--ink)'],['done','Выполнено','var(--ok)']].map(([k,label,color])=>({n:cnt(k),label,color,onClick:()=>this.go({screen:'tasks',f:k})})),
